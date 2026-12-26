@@ -1,10 +1,28 @@
 {
   "name": "dsh-parcel-radar",
   "version": "0.2.1",
-  "private": true,
   "description": "快递雷达：在 DeepSeek Harness 里用一个独立页面聚合查看各快递的物流进度，支持隐藏单号与电话号码的隐私打码。",
   "type": "module",
   "license": "MIT",
+  "author": "Eriko",
+  "homepage": "https://github.com/Erikoyyy/dsh-parcel-radar#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Erikoyyy/dsh-parcel-radar.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Erikoyyy/dsh-parcel-radar/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "parcel",
+    "package-tracking",
+    "logistics"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
   "main": "lib/index.js",
   "exports": {
     ".": {
@@ -23,7 +41,8 @@
     "README.md",
     "LICENSE",
     "THIRD_PARTY_NOTICES.md",
-    "docs/preview.png"
+    "docs/preview.png",
+    "screenshots.json"
   ],
   "dsh": {
     "manifestVersion": 1,

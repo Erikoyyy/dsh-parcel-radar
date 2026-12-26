@@ -87,5 +87,6 @@
 - `lib/client.js` — Client 插件：`main` 独立页面 + `sidebar.panellist` 带状态小红点的图标；原生 React，无外部前端依赖。
 - `cordis.patch.yml` — bundle 插入声明，不包含个人路径。
 - `docs/preview.png` — README 用的界面预览图（已开启隐私打码）。
+- `screenshots.json` — 插件市场详情页的截图清单（指向 `docs/preview.png`）。
 
 当前版本 `0.2.1`：在 `0.2.0` 基础上把默认数据目录改成跟随当前用户的 `DSH_HOME` / 主目录，补全安装文档；功能不变。
