@@ -1,6 +1,6 @@
 # 快递雷达 bundle patch: insert the host+client package into the desktop profile.
+# Data uses a portable default under the current user's DSH storage directory.
+# For a custom location, add `config: { dataDir: '/your/path' }` to this row.
 - insert:
     - id: parcel-radar
       name: 'dsh-parcel-radar'
-      config:
-        dataDir: 'D:/deepseekworkplace/.dsh-plugin-storage/parcel-radar'

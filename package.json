@@ -1,6 +1,6 @@
 {
   "name": "dsh-parcel-radar",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "private": true,
   "description": "快递雷达：在 DeepSeek Harness 里用一个独立页面聚合查看各快递的物流进度，支持隐藏单号与电话号码的隐私打码。",
   "type": "module",
