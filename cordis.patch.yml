@@ -1,0 +1,6 @@
+# 快递雷达 bundle patch: insert the host+client package into the desktop profile.
+- insert:
+    - id: parcel-radar
+      name: 'dsh-parcel-radar'
+      config:
+        dataDir: 'D:/deepseekworkplace/.dsh-plugin-storage/parcel-radar'
